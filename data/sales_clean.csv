@@ -1,0 +1,241 @@
+id_pedido;data_pedido;cliente_id;cidade;categoria;produto;quantidade;preco_unitario;status;receita
+PED-1034;2026-01-05;CLI-012;Campinas;Esportes;Kit Halteres 10kg;1;239,0;concluido;239,0
+PED-1158;2026-01-05;CLI-034;Belo Horizonte;Informática;Teclado Mecânico RGB;2;389,9;cancelado;779,8
+PED-1022;2026-01-06;CLI-015;Campinas;Esportes;Tapete de Yoga;1;99,9;concluido;99,9
+PED-1164;2026-01-10;CLI-048;São Paulo;Informática;Monitor Ultrawide 29;3;1599,0;concluido;4797,0
+PED-1229;2026-01-11;CLI-037;Campinas;Informática;Monitor Ultrawide 29;2;1599,0;concluido;3198,0
+PED-1119;2026-01-12;CLI-056;Porto Alegre;Casa e Cozinha;Cafeteira Expresso;1;549,0;cancelado;549,0
+PED-1196;2026-01-12;CLI-056;São Paulo;Livros;Engenharia de Prompts na Prática;1;79,9;concluido;79,9
+PED-1236;2026-01-13;CLI-082;Rio de Janeiro;Informática;Notebook Pro 15;1;4299,0;concluido;4299,0
+PED-1240;2026-01-13;CLI-026;Salvador;Informática;Teclado Mecânico RGB;1;389,9;concluido;389,9
+PED-1232;2026-01-14;CLI-031;Rio de Janeiro;Moda;Camiseta Algodão Premium;1;89,9;concluido;89,9
+PED-1031;2026-01-15;CLI-084;Fortaleza;Eletrônicos;Carregador Turbo USB-C;2;119,9;concluido;239,8
+PED-1048;2026-01-15;CLI-012;Curitiba;Esportes;Bicicleta Ergonométrica;1;1499,0;pendente;1499,0
+PED-1109;2026-01-15;CLI-020;São Paulo;Casa e Cozinha;Aspirador Robô;1;1199,0;concluido;1199,0
+PED-1012;2026-01-16;CLI-030;Brasília;Moda;Camiseta Algodão Premium;1;89,9;concluido;89,9
+PED-1193;2026-01-16;CLI-001;São Paulo;Livros;Arquitetura Limpa;2;94,5;concluido;189,0
+PED-1112;2026-01-17;CLI-079;Recife;Eletrônicos;Smartwatch Fit;2;699,0;concluido;1398,0
+PED-1174;2026-01-17;CLI-062;Brasília;Informática;Notebook Pro 15;1;4299,0;concluido;4299,0
+PED-1027;2026-01-18;CLI-044;São Paulo;Casa e Cozinha;Fritadeira Air Fryer 5L;1;459,9;pendente;459,9
+PED-1044;2026-01-19;CLI-032;Rio de Janeiro;Eletrônicos;Caixa de Som Portátil;2;279,5;cancelado;559,0
+PED-1069;2026-01-20;CLI-059;Rio de Janeiro;Casa e Cozinha;Fritadeira Air Fryer 5L;2;459,9;concluido;919,8
+PED-1175;2026-01-20;CLI-011;Rio de Janeiro;Eletrônicos;Smartwatch Fit;1;699,0;cancelado;699,0
+PED-1235;2026-01-23;CLI-068;Recife;Eletrônicos;Fone Bluetooth ANC;1;349,9;concluido;349,9
+PED-1142;2026-01-25;CLI-056;Recife;Moda;Jaqueta Corta-Vento;1;249,9;cancelado;249,9
+PED-1180;2026-01-25;CLI-056;São Paulo;Moda;Tênis Casual Urbano;1;299,9;cancelado;299,9
+PED-1138;2026-01-27;CLI-068;Campinas;Eletrônicos;Smartwatch Fit;1;699,0;cancelado;699,0
+PED-1209;2026-01-28;CLI-044;Fortaleza;Eletrônicos;Smartwatch Fit;1;699,0;pendente;699,0
+PED-1071;2026-01-29;CLI-055;São Paulo;Moda;Camiseta Algodão Premium;1;89,9;concluido;89,9
+PED-1093;2026-01-29;CLI-056;Recife;Casa e Cozinha;Jogo de Panelas Antiaderente;2;329,0;concluido;658,0
+PED-1016;2026-01-30;CLI-020;Curitiba;Moda;Camiseta Algodão Premium;2;89,9;concluido;179,8
+PED-1110;2026-02-01;CLI-072;Porto Alegre;Casa e Cozinha;Fritadeira Air Fryer 5L;2;459,9;concluido;919,8
+PED-1072;2026-02-02;CLI-059;São Paulo;Informática;Teclado Mecânico RGB;4;389,9;concluido;1559,6
+PED-1225;2026-02-02;CLI-037;São Paulo;Eletrônicos;Carregador Turbo USB-C;3;119,9;concluido;359,7
+PED-1024;2026-02-03;CLI-017;Curitiba;Livros;Arquitetura Limpa;1;94,5;cancelado;94,5
+PED-1082;2026-02-03;CLI-080;Belo Horizonte;Esportes;Bicicleta Ergonométrica;1;1499,0;concluido;1499,0
+PED-1137;2026-02-03;CLI-065;Recife;Informática;Notebook Pro 15;3;4299,0;concluido;12897,0
+PED-1042;2026-02-04;CLI-083;Rio de Janeiro;Informática;Notebook Pro 15;1;4299,0;cancelado;4299,0
+PED-1049;2026-02-04;CLI-082;Recife;Eletrônicos;Carregador Turbo USB-C;1;119,9;concluido;119,9
+PED-1170;2026-02-04;CLI-070;São Paulo;Eletrônicos;Fone Bluetooth ANC;1;349,9;concluido;349,9
+PED-1083;2026-02-05;CLI-060;São Paulo;Informática;Teclado Mecânico RGB;1;389,9;concluido;389,9
+PED-1161;2026-02-06;CLI-006;Campinas;Informática;Mouse Sem Fio Ergonômico;1;169,9;concluido;169,9
+PED-1144;2026-02-08;CLI-032;Belo Horizonte;Casa e Cozinha;Fritadeira Air Fryer 5L;1;459,9;concluido;459,9
+PED-1087;2026-02-10;CLI-031;São Paulo;Casa e Cozinha;Fritadeira Air Fryer 5L;1;459,9;concluido;459,9
+PED-1139;2026-02-10;CLI-010;Belo Horizonte;Livros;Engenharia de Prompts na Prática;2;79,9;concluido;159,8
+PED-1163;2026-02-10;CLI-054;Curitiba;Esportes;Tênis Running Performance;3;489,9;concluido;1469,7
+PED-1019;2026-02-11;CLI-059;São Paulo;Moda;Mochila Executiva;4;219,5;pendente;878,0
+PED-1121;2026-02-15;CLI-061;Belo Horizonte;Informática;Teclado Mecânico RGB;1;389,9;cancelado;389,9
+PED-1020;2026-02-16;CLI-065;Campinas;Esportes;Tapete de Yoga;3;99,9;concluido;299,7
+PED-1094;2026-02-16;CLI-067;Recife;Informática;Mouse Sem Fio Ergonômico;1;169,9;pendente;169,9
+PED-1105;2026-02-16;CLI-039;São Paulo;Casa e Cozinha;Aspirador Robô;1;1199,0;concluido;1199,0
+PED-1097;2026-02-17;CLI-063;São Paulo;Moda;Mochila Executiva;1;219,5;cancelado;219,5
+PED-1039;2026-02-18;CLI-009;Belo Horizonte;Casa e Cozinha;Fritadeira Air Fryer 5L;1;459,9;concluido;459,9
+PED-1061;2026-02-19;CLI-033;São Paulo;Informática;Monitor Ultrawide 29;1;1599,0;concluido;1599,0
+PED-1166;2026-02-19;CLI-016;Campinas;Esportes;Bicicleta Ergonométrica;2;1499,0;cancelado;2998,0
+PED-1068;2026-02-21;CLI-019;São Paulo;Informática;Mouse Sem Fio Ergonômico;2;169,9;pendente;339,8
+PED-1090;2026-02-21;CLI-010;Belo Horizonte;Esportes;Kit Halteres 10kg;1;239,0;pendente;239,0
+PED-1047;2026-02-24;CLI-044;São Paulo;Casa e Cozinha;Aspirador Robô;1;1199,0;concluido;1199,0
+PED-1035;2026-02-25;CLI-052;Salvador;Eletrônicos;Fone Bluetooth ANC;4;349,9;concluido;1399,6
+PED-1077;2026-02-25;CLI-009;Rio de Janeiro;Informática;Mouse Sem Fio Ergonômico;1;169,9;concluido;169,9
+PED-1183;2026-02-25;CLI-020;Curitiba;Eletrônicos;Fone Bluetooth ANC;1;349,9;concluido;349,9
+PED-1005;2026-02-26;CLI-044;São Paulo;Informática;Teclado Mecânico RGB;3;389,9;cancelado;1169,7
+PED-1037;2026-02-26;CLI-008;Belo Horizonte;Casa e Cozinha;Aspirador Robô;1;1199,0;cancelado;1199,0
+PED-1188;2026-02-26;CLI-049;Rio de Janeiro;Informática;Teclado Mecânico RGB;1;389,9;concluido;389,9
+PED-1056;2026-02-27;CLI-026;Brasília;Informática;Teclado Mecânico RGB;2;389,9;concluido;779,8
+PED-1057;2026-02-28;CLI-004;Curitiba;Informática;Teclado Mecânico RGB;3;389,9;pendente;1169,7
+PED-1116;2026-02-28;CLI-083;São Paulo;Informática;Monitor Ultrawide 29;1;1599,0;concluido;1599,0
+PED-1129;2026-02-28;CLI-015;Belo Horizonte;Eletrônicos;Smartwatch Fit;1;699,0;pendente;699,0
+PED-1228;2026-02-28;CLI-004;Rio de Janeiro;Eletrônicos;Caixa de Som Portátil;2;279,5;concluido;559,0
+PED-1149;2026-03-03;CLI-049;Belo Horizonte;Casa e Cozinha;Aspirador Robô;1;1199,0;cancelado;1199,0
+PED-1171;2026-03-03;CLI-076;Rio de Janeiro;Eletrônicos;Fone Bluetooth ANC;1;349,9;concluido;349,9
+PED-1096;2026-03-05;CLI-060;Belo Horizonte;Casa e Cozinha;Aspirador Robô;1;1199,0;concluido;1199,0
+PED-1199;2026-03-05;CLI-056;Belo Horizonte;Casa e Cozinha;Jogo de Panelas Antiaderente;3;329,0;pendente;987,0
+PED-1014;2026-03-06;CLI-072;Belo Horizonte;Moda;Camiseta Algodão Premium;3;89,9;concluido;269,7
+PED-1032;2026-03-06;CLI-025;São Paulo;Informática;Mouse Sem Fio Ergonômico;1;169,9;concluido;169,9
+PED-1033;2026-03-06;CLI-010;Rio de Janeiro;Esportes;Bicicleta Ergonométrica;1;1499,0;concluido;1499,0
+PED-1040;2026-03-06;CLI-075;Belo Horizonte;Casa e Cozinha;Jogo de Panelas Antiaderente;2;329,0;concluido;658,0
+PED-1055;2026-03-06;CLI-035;São Paulo;Moda;Camiseta Algodão Premium;3;89,9;concluido;269,7
+PED-1224;2026-03-07;CLI-007;Curitiba;Esportes;Bicicleta Ergonométrica;2;1499,0;concluido;2998,0
+PED-1146;2026-03-08;CLI-059;São Paulo;Eletrônicos;Carregador Turbo USB-C;3;119,9;cancelado;359,7
+PED-1202;2026-03-08;CLI-026;São Paulo;Eletrônicos;Fone Bluetooth ANC;1;349,9;pendente;349,9
+PED-1059;2026-03-09;CLI-023;Belo Horizonte;Livros;Python para Análise de Dados;1;119,0;concluido;119,0
+PED-1006;2026-03-10;CLI-006;Porto Alegre;Casa e Cozinha;Jogo de Panelas Antiaderente;1;329,0;concluido;329,0
+PED-1046;2026-03-10;CLI-015;Salvador;Moda;Tênis Casual Urbano;1;299,9;cancelado;299,9
+PED-1010;2026-03-11;CLI-083;São Paulo;Casa e Cozinha;Fritadeira Air Fryer 5L;1;459,9;concluido;459,9
+PED-1127;2026-03-11;CLI-071;São Paulo;Informática;Mouse Sem Fio Ergonômico;1;169,9;cancelado;169,9
+PED-1011;2026-03-12;CLI-082;Curitiba;Eletrônicos;Caixa de Som Portátil;3;279,5;pendente;838,5
+PED-1102;2026-03-12;CLI-040;São Paulo;Eletrônicos;Smartwatch Fit;1;699,0;pendente;699,0
+PED-1191;2026-03-12;CLI-028;Porto Alegre;Eletrônicos;Carregador Turbo USB-C;1;119,9;cancelado;119,9
+PED-1004;2026-03-14;CLI-001;Porto Alegre;Eletrônicos;Carregador Turbo USB-C;1;119,9;concluido;119,9
+PED-1009;2026-03-14;CLI-059;Curitiba;Informática;Teclado Mecânico RGB;1;389,9;cancelado;389,9
+PED-1029;2026-03-14;CLI-063;São Paulo;Eletrônicos;Carregador Turbo USB-C;1;119,9;concluido;119,9
+PED-1058;2026-03-14;CLI-045;Curitiba;Informática;Teclado Mecânico RGB;3;389,9;concluido;1169,7
+PED-1130;2026-03-17;CLI-066;Curitiba;Informática;Mouse Sem Fio Ergonômico;4;169,9;concluido;679,6
+PED-1154;2026-03-18;CLI-042;Porto Alegre;Eletrônicos;Smartwatch Fit;2;699,0;concluido;1398,0
+PED-1156;2026-03-18;CLI-044;Brasília;Informática;Notebook Pro 15;1;4299,0;concluido;4299,0
+PED-1143;2026-03-19;CLI-004;São Paulo;Moda;Mochila Executiva;1;219,5;concluido;219,5
+PED-1065;2026-03-20;CLI-037;São Paulo;Moda;Mochila Executiva;1;219,5;concluido;219,5
+PED-1091;2026-03-20;CLI-077;Brasília;Moda;Jaqueta Corta-Vento;1;249,9;concluido;249,9
+PED-1117;2026-03-21;CLI-077;Porto Alegre;Casa e Cozinha;Aspirador Robô;1;1199,0;concluido;1199,0
+PED-1089;2026-03-22;CLI-014;Belo Horizonte;Livros;Estatística Prática para Cientistas de Dados;1;109,9;pendente;109,9
+PED-1206;2026-03-22;CLI-060;Rio de Janeiro;Eletrônicos;Caixa de Som Portátil;1;279,5;concluido;279,5
+PED-1222;2026-03-22;CLI-061;Salvador;Eletrônicos;Carregador Turbo USB-C;1;119,9;concluido;119,9
+PED-1076;2026-03-24;CLI-070;São Paulo;Eletrônicos;Carregador Turbo USB-C;2;119,9;pendente;239,8
+PED-1123;2026-03-25;CLI-014;Brasília;Informática;Mouse Sem Fio Ergonômico;1;169,9;concluido;169,9
+PED-1194;2026-03-26;CLI-016;São Paulo;Moda;Tênis Casual Urbano;1;299,9;concluido;299,9
+PED-1169;2026-03-27;CLI-019;Porto Alegre;Casa e Cozinha;Aspirador Robô;3;1199,0;concluido;3597,0
+PED-1212;2026-03-28;CLI-009;Rio de Janeiro;Casa e Cozinha;Jogo de Panelas Antiaderente;1;329,0;pendente;329,0
+PED-1084;2026-03-29;CLI-049;São Paulo;Livros;Estatística Prática para Cientistas de Dados;1;109,9;concluido;109,9
+PED-1200;2026-03-29;CLI-029;Rio de Janeiro;Eletrônicos;Fone Bluetooth ANC;1;349,9;concluido;349,9
+PED-1060;2026-03-31;CLI-041;Rio de Janeiro;Livros;Python para Análise de Dados;1;119,0;concluido;119,0
+PED-1134;2026-03-31;CLI-043;Belo Horizonte;Casa e Cozinha;Jogo de Panelas Antiaderente;3;329,0;concluido;987,0
+PED-1237;2026-03-31;CLI-031;Porto Alegre;Casa e Cozinha;Aspirador Robô;1;1199,0;concluido;1199,0
+PED-1201;2026-04-01;CLI-045;Porto Alegre;Esportes;Kit Halteres 10kg;1;239,0;concluido;239,0
+PED-1052;2026-04-03;CLI-027;Curitiba;Casa e Cozinha;Aspirador Robô;2;1199,0;concluido;2398,0
+PED-1015;2026-04-04;CLI-029;Fortaleza;Eletrônicos;Carregador Turbo USB-C;1;119,9;concluido;119,9
+PED-1088;2026-04-06;CLI-022;Curitiba;Livros;Python para Análise de Dados;2;119,0;concluido;238,0
+PED-1101;2026-04-06;CLI-061;Belo Horizonte;Informática;Teclado Mecânico RGB;1;389,9;concluido;389,9
+PED-1184;2026-04-06;CLI-015;Porto Alegre;Casa e Cozinha;Jogo de Panelas Antiaderente;3;329,0;pendente;987,0
+PED-1159;2026-04-07;CLI-014;Curitiba;Informática;Teclado Mecânico RGB;3;389,9;concluido;1169,7
+PED-1017;2026-04-09;CLI-077;Fortaleza;Casa e Cozinha;Cafeteira Expresso;2;549,0;concluido;1098,0
+PED-1223;2026-04-09;CLI-065;Belo Horizonte;Livros;Arquitetura Limpa;2;94,5;concluido;189,0
+PED-1211;2026-04-11;CLI-053;Porto Alegre;Casa e Cozinha;Cafeteira Expresso;2;549,0;cancelado;1098,0
+PED-1150;2026-04-13;CLI-036;São Paulo;Esportes;Bicicleta Ergonométrica;3;1499,0;pendente;4497,0
+PED-1125;2026-04-15;CLI-066;Brasília;Eletrônicos;Carregador Turbo USB-C;1;119,9;concluido;119,9
+PED-1197;2026-04-15;CLI-082;Rio de Janeiro;Eletrônicos;Fone Bluetooth ANC;4;349,9;concluido;1399,6
+PED-1030;2026-04-16;CLI-025;São Paulo;Casa e Cozinha;Aspirador Robô;1;1199,0;concluido;1199,0
+PED-1099;2026-04-16;CLI-063;Belo Horizonte;Informática;Mouse Sem Fio Ergonômico;2;169,9;concluido;339,8
+PED-1054;2026-04-17;CLI-004;São Paulo;Livros;Estatística Prática para Cientistas de Dados;2;109,9;pendente;219,8
+PED-1178;2026-04-17;CLI-044;Brasília;Informática;Notebook Pro 15;1;4299,0;concluido;4299,0
+PED-1132;2026-04-18;CLI-044;Campinas;Casa e Cozinha;Cafeteira Expresso;1;549,0;concluido;549,0
+PED-1227;2026-04-18;CLI-007;Rio de Janeiro;Informática;Mouse Sem Fio Ergonômico;4;169,9;concluido;679,6
+PED-1064;2026-04-19;CLI-049;Curitiba;Esportes;Tapete de Yoga;1;99,9;concluido;99,9
+PED-1078;2026-04-19;CLI-050;Salvador;Casa e Cozinha;Cafeteira Expresso;3;549,0;pendente;1647,0
+PED-1025;2026-04-20;CLI-028;Campinas;Moda;Tênis Casual Urbano;2;299,9;concluido;599,8
+PED-1182;2026-04-20;CLI-007;Recife;Casa e Cozinha;Aspirador Robô;1;1199,0;concluido;1199,0
+PED-1234;2026-04-21;CLI-001;Curitiba;Informática;Mouse Sem Fio Ergonômico;1;169,9;cancelado;169,9
+PED-1177;2026-04-22;CLI-013;Porto Alegre;Eletrônicos;Smartwatch Fit;1;699,0;concluido;699,0
+PED-1122;2026-04-23;CLI-082;Brasília;Livros;Estatística Prática para Cientistas de Dados;1;109,9;concluido;109,9
+PED-1226;2026-04-23;CLI-012;Campinas;Eletrônicos;Carregador Turbo USB-C;3;119,9;concluido;359,7
+PED-1210;2026-04-24;CLI-057;Belo Horizonte;Casa e Cozinha;Aspirador Robô;1;1199,0;concluido;1199,0
+PED-1221;2026-04-25;CLI-079;Rio de Janeiro;Moda;Camiseta Algodão Premium;1;89,9;concluido;89,9
+PED-1100;2026-04-26;CLI-003;São Paulo;Eletrônicos;Smartwatch Fit;1;699,0;cancelado;699,0
+PED-1230;2026-04-26;CLI-079;São Paulo;Eletrônicos;Caixa de Som Portátil;1;279,5;concluido;279,5
+PED-1111;2026-04-27;CLI-057;Rio de Janeiro;Casa e Cozinha;Jogo de Panelas Antiaderente;1;329,0;cancelado;329,0
+PED-1114;2026-04-27;CLI-077;Belo Horizonte;Eletrônicos;Caixa de Som Portátil;2;279,5;cancelado;559,0
+PED-1173;2026-04-27;CLI-065;São Paulo;Casa e Cozinha;Aspirador Robô;1;1199,0;concluido;1199,0
+PED-1036;2026-04-28;CLI-037;Rio de Janeiro;Livros;Estatística Prática para Cientistas de Dados;1;109,9;concluido;109,9
+PED-1115;2026-04-28;CLI-010;Curitiba;Livros;Arquitetura Limpa;1;94,5;concluido;94,5
+PED-1131;2026-04-28;CLI-071;São Paulo;Eletrônicos;Smartwatch Fit;3;699,0;concluido;2097,0
+PED-1085;2026-05-02;CLI-003;Porto Alegre;Eletrônicos;Caixa de Som Portátil;1;279,5;concluido;279,5
+PED-1205;2026-05-02;CLI-057;Curitiba;Moda;Jaqueta Corta-Vento;1;249,9;concluido;249,9
+PED-1074;2026-05-03;CLI-058;São Paulo;Informática;Teclado Mecânico RGB;2;389,9;concluido;779,8
+PED-1136;2026-05-03;CLI-049;Rio de Janeiro;Casa e Cozinha;Fritadeira Air Fryer 5L;1;459,9;concluido;459,9
+PED-1038;2026-05-04;CLI-065;Campinas;Casa e Cozinha;Cafeteira Expresso;4;549,0;concluido;2196,0
+PED-1108;2026-05-04;CLI-015;Brasília;Informática;Notebook Pro 15;1;4299,0;cancelado;4299,0
+PED-1075;2026-05-06;CLI-081;São Paulo;Informática;Teclado Mecânico RGB;1;389,9;concluido;389,9
+PED-1081;2026-05-06;CLI-004;Rio de Janeiro;Casa e Cozinha;Jogo de Panelas Antiaderente;2;329,0;concluido;658,0
+PED-1141;2026-05-06;CLI-070;São Paulo;Eletrônicos;Caixa de Som Portátil;4;279,5;pendente;1118,0
+PED-1217;2026-05-06;CLI-025;São Paulo;Eletrônicos;Fone Bluetooth ANC;1;349,9;concluido;349,9
+PED-1070;2026-05-08;CLI-052;São Paulo;Casa e Cozinha;Cafeteira Expresso;3;549,0;pendente;1647,0
+PED-1151;2026-05-09;CLI-037;Porto Alegre;Eletrônicos;Caixa de Som Portátil;1;279,5;concluido;279,5
+PED-1003;2026-05-11;CLI-078;São Paulo;Eletrônicos;Carregador Turbo USB-C;1;119,9;cancelado;119,9
+PED-1063;2026-05-11;CLI-040;Curitiba;Informática;Teclado Mecânico RGB;1;389,9;concluido;389,9
+PED-1218;2026-05-11;CLI-070;Brasília;Esportes;Bicicleta Ergonométrica;2;1499,0;pendente;2998,0
+PED-1216;2026-05-12;CLI-047;São Paulo;Informática;Monitor Ultrawide 29;1;1599,0;pendente;1599,0
+PED-1067;2026-05-13;CLI-085;Curitiba;Informática;Monitor Ultrawide 29;2;1599,0;concluido;3198,0
+PED-1126;2026-05-14;CLI-047;Curitiba;Informática;Mouse Sem Fio Ergonômico;2;169,9;concluido;339,8
+PED-1041;2026-05-15;CLI-041;Campinas;Eletrônicos;Caixa de Som Portátil;1;279,5;concluido;279,5
+PED-1104;2026-05-16;CLI-077;Rio de Janeiro;Eletrônicos;Smartwatch Fit;1;699,0;concluido;699,0
+PED-1172;2026-05-16;CLI-015;Porto Alegre;Informática;Teclado Mecânico RGB;1;389,9;concluido;389,9
+PED-1045;2026-05-17;CLI-002;Curitiba;Casa e Cozinha;Cafeteira Expresso;3;549,0;concluido;1647,0
+PED-1155;2026-05-17;CLI-065;Campinas;Esportes;Tapete de Yoga;3;99,9;concluido;299,7
+PED-1080;2026-05-19;CLI-070;Porto Alegre;Esportes;Tênis Running Performance;1;489,9;concluido;489,9
+PED-1103;2026-05-19;CLI-024;São Paulo;Moda;Mochila Executiva;2;219,5;pendente;439,0
+PED-1162;2026-05-19;CLI-018;Rio de Janeiro;Informática;Mouse Sem Fio Ergonômico;2;169,9;pendente;339,8
+PED-1147;2026-05-21;CLI-021;São Paulo;Livros;Engenharia de Prompts na Prática;2;79,9;concluido;159,8
+PED-1238;2026-05-21;CLI-044;Brasília;Eletrônicos;Carregador Turbo USB-C;4;119,9;concluido;479,6
+PED-1124;2026-05-22;CLI-005;Rio de Janeiro;Informática;Teclado Mecânico RGB;1;389,9;pendente;389,9
+PED-1231;2026-05-22;CLI-078;Belo Horizonte;Eletrônicos;Caixa de Som Portátil;1;279,5;concluido;279,5
+PED-1106;2026-05-23;CLI-038;Curitiba;Eletrônicos;Carregador Turbo USB-C;1;119,9;concluido;119,9
+PED-1050;2026-05-25;CLI-002;São Paulo;Livros;Arquitetura Limpa;1;94,5;concluido;94,5
+PED-1181;2026-05-25;CLI-072;Rio de Janeiro;Eletrônicos;Caixa de Som Portátil;3;279,5;pendente;838,5
+PED-1043;2026-05-26;CLI-013;São Paulo;Eletrônicos;Caixa de Som Portátil;1;279,5;concluido;279,5
+PED-1168;2026-05-26;CLI-027;São Paulo;Moda;Tênis Casual Urbano;2;299,9;concluido;599,8
+PED-1013;2026-05-27;CLI-041;São Paulo;Informática;Mouse Sem Fio Ergonômico;1;169,9;concluido;169,9
+PED-1023;2026-05-27;CLI-011;São Paulo;Informática;Notebook Pro 15;4;4299,0;concluido;17196,0
+PED-1189;2026-05-27;CLI-077;São Paulo;Eletrônicos;Smartwatch Fit;2;699,0;concluido;1398,0
+PED-1107;2026-05-28;CLI-037;Belo Horizonte;Informática;Monitor Ultrawide 29;4;1599,0;concluido;6396,0
+PED-1079;2026-05-29;CLI-049;Belo Horizonte;Livros;Engenharia de Prompts na Prática;2;79,9;concluido;159,8
+PED-1120;2026-05-29;CLI-076;Recife;Livros;Engenharia de Prompts na Prática;1;79,9;pendente;79,9
+PED-1051;2026-05-31;CLI-071;São Paulo;Eletrônicos;Caixa de Som Portátil;1;279,5;concluido;279,5
+PED-1176;2026-05-31;CLI-071;Porto Alegre;Informática;Teclado Mecânico RGB;1;389,9;cancelado;389,9
+PED-1133;2026-06-01;CLI-075;Fortaleza;Informática;Monitor Ultrawide 29;1;1599,0;concluido;1599,0
+PED-1095;2026-06-02;CLI-035;Rio de Janeiro;Informática;Notebook Pro 15;1;4299,0;concluido;4299,0
+PED-1233;2026-06-03;CLI-069;São Paulo;Casa e Cozinha;Fritadeira Air Fryer 5L;2;459,9;concluido;919,8
+PED-1021;2026-06-06;CLI-026;São Paulo;Moda;Jaqueta Corta-Vento;2;249,9;concluido;499,8
+PED-1128;2026-06-06;CLI-031;Curitiba;Informática;Notebook Pro 15;1;4299,0;concluido;4299,0
+PED-1073;2026-06-07;CLI-065;Rio de Janeiro;Esportes;Tênis Running Performance;3;489,9;pendente;1469,7
+PED-1145;2026-06-07;CLI-049;Curitiba;Informática;Monitor Ultrawide 29;1;1599,0;cancelado;1599,0
+PED-1207;2026-06-08;CLI-077;Belo Horizonte;Informática;Notebook Pro 15;1;4299,0;concluido;4299,0
+PED-1053;2026-06-09;CLI-020;Campinas;Eletrônicos;Smartwatch Fit;4;699,0;concluido;2796,0
+PED-1152;2026-06-09;CLI-033;Curitiba;Moda;Tênis Casual Urbano;2;299,9;cancelado;599,8
+PED-1198;2026-06-09;CLI-059;Brasília;Esportes;Bicicleta Ergonométrica;1;1499,0;concluido;1499,0
+PED-1219;2026-06-09;CLI-017;Belo Horizonte;Eletrônicos;Smartwatch Fit;3;699,0;pendente;2097,0
+PED-1185;2026-06-10;CLI-079;Curitiba;Casa e Cozinha;Aspirador Robô;1;1199,0;concluido;1199,0
+PED-1220;2026-06-10;CLI-022;Porto Alegre;Eletrônicos;Caixa de Som Portátil;2;279,5;concluido;559,0
+PED-1007;2026-06-11;CLI-080;Salvador;Informática;Monitor Ultrawide 29;2;1599,0;concluido;3198,0
+PED-1203;2026-06-11;CLI-064;Belo Horizonte;Casa e Cozinha;Jogo de Panelas Antiaderente;2;329,0;concluido;658,0
+PED-1028;2026-06-12;CLI-008;São Paulo;Esportes;Tapete de Yoga;1;99,9;concluido;99,9
+PED-1239;2026-06-12;CLI-024;Brasília;Eletrônicos;Carregador Turbo USB-C;1;119,9;concluido;119,9
+PED-1001;2026-06-14;CLI-015;São Paulo;Informática;Monitor Ultrawide 29;1;1599,0;concluido;1599,0
+PED-1167;2026-06-14;CLI-077;Recife;Eletrônicos;Caixa de Som Portátil;1;279,5;concluido;279,5
+PED-1204;2026-06-15;CLI-082;Fortaleza;Informática;Teclado Mecânico RGB;1;389,9;concluido;389,9
+PED-1215;2026-06-15;CLI-043;Brasília;Casa e Cozinha;Cafeteira Expresso;2;549,0;concluido;1098,0
+PED-1153;2026-06-16;CLI-006;Rio de Janeiro;Informática;Teclado Mecânico RGB;2;389,9;concluido;779,8
+PED-1160;2026-06-16;CLI-009;Curitiba;Informática;Teclado Mecânico RGB;2;389,9;concluido;779,8
+PED-1086;2026-06-17;CLI-006;Porto Alegre;Livros;Arquitetura Limpa;3;94,5;cancelado;283,5
+PED-1140;2026-06-17;CLI-011;Brasília;Esportes;Tênis Running Performance;4;489,9;cancelado;1959,6
+PED-1208;2026-06-17;CLI-025;Rio de Janeiro;Informática;Monitor Ultrawide 29;4;1599,0;concluido;6396,0
+PED-1214;2026-06-18;CLI-085;Rio de Janeiro;Casa e Cozinha;Cafeteira Expresso;1;549,0;concluido;549,0
+PED-1187;2026-06-19;CLI-052;São Paulo;Moda;Jaqueta Corta-Vento;1;249,9;concluido;249,9
+PED-1213;2026-06-19;CLI-078;Salvador;Informática;Monitor Ultrawide 29;3;1599,0;concluido;4797,0
+PED-1008;2026-06-20;CLI-030;Porto Alegre;Livros;Arquitetura Limpa;3;94,5;concluido;283,5
+PED-1092;2026-06-20;CLI-048;São Paulo;Casa e Cozinha;Cafeteira Expresso;3;549,0;concluido;1647,0
+PED-1113;2026-06-20;CLI-011;São Paulo;Eletrônicos;Fone Bluetooth ANC;1;349,9;concluido;349,9
+PED-1062;2026-06-21;CLI-043;Curitiba;Casa e Cozinha;Cafeteira Expresso;2;549,0;concluido;1098,0
+PED-1179;2026-06-21;CLI-033;Rio de Janeiro;Eletrônicos;Carregador Turbo USB-C;1;119,9;concluido;119,9
+PED-1026;2026-06-22;CLI-084;Rio de Janeiro;Esportes;Tênis Running Performance;1;489,9;concluido;489,9
+PED-1066;2026-06-23;CLI-028;Belo Horizonte;Moda;Tênis Casual Urbano;2;299,9;concluido;599,8
+PED-1190;2026-06-23;CLI-011;São Paulo;Casa e Cozinha;Jogo de Panelas Antiaderente;2;329,0;concluido;658,0
+PED-1002;2026-06-24;CLI-070;São Paulo;Informática;Notebook Pro 15;1;4299,0;concluido;4299,0
+PED-1157;2026-06-24;CLI-051;Recife;Moda;Mochila Executiva;1;219,5;concluido;219,5
+PED-1192;2026-06-24;CLI-076;Belo Horizonte;Casa e Cozinha;Cafeteira Expresso;1;549,0;cancelado;549,0
+PED-1018;2026-06-25;CLI-069;Porto Alegre;Moda;Mochila Executiva;1;219,5;concluido;219,5
+PED-1165;2026-06-26;CLI-048;Belo Horizonte;Livros;Engenharia de Prompts na Prática;1;79,9;concluido;79,9
+PED-1118;2026-06-27;CLI-039;Curitiba;Livros;Estatística Prática para Cientistas de Dados;1;109,9;cancelado;109,9
+PED-1148;2026-06-27;CLI-033;Rio de Janeiro;Informática;Mouse Sem Fio Ergonômico;3;169,9;concluido;509,7
+PED-1135;2026-06-29;CLI-031;Belo Horizonte;Eletrônicos;Carregador Turbo USB-C;1;119,9;pendente;119,9
+PED-1098;2026-06-30;CLI-036;Belo Horizonte;Casa e Cozinha;Fritadeira Air Fryer 5L;1;459,9;pendente;459,9
+PED-1186;2026-06-30;CLI-040;Campinas;Informática;Monitor Ultrawide 29;3;1599,0;concluido;4797,0
+PED-1195;2026-07-01;CLI-030;Belo Horizonte;Esportes;Tapete de Yoga;1;99,9;pendente;99,9

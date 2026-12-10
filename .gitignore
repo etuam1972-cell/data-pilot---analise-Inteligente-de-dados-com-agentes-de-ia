@@ -1,0 +1,19 @@
+# Variáveis de ambiente (nunca versionar a chave real)
+.env
+
+# Ambientes virtuais e caches Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Streamlit local
+.streamlit/secrets.toml
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
